@@ -1,0 +1,17 @@
+{
+  "@@locale": "en",
+  "chats": "Chats",
+  "profile": "Profile",
+  "signOut": "Sign Out",
+  "generalChat": "General Chat",
+  "groupSubtitle": "Public group for everyone",
+  "startNewChat": "Start New Chat",
+  "noPrivateChats": "You have no private chats yet.",
+  "username": "Username",
+  "password": "Password",
+  "email": "Email",
+  "signIn": "Sign In",
+  "signUp": "Sign Up",
+  "noAccountPrompt": "Don't have an account? Sign Up",
+  "hasAccountPrompt": "Already have an account? Sign In"
+}
